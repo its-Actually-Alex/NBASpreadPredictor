@@ -20,6 +20,7 @@ def get_season_games(season='2024-25'):
         "TEAM_ABBREVIATION",
         "MATCHUP",
         "GAME_ID",
+        "GAME_DATE",
         "WL",
         "PTS",
         "FG_PCT",
@@ -39,7 +40,7 @@ def get_season_games(season='2024-25'):
     home_games["OPP_PTS"] = home_games["OPP_PTS"].astype(int)
 
     #Save to CSV
-    output = '../data/raw/nba_games_2023_24.csv'
+    output = '../data/raw/nba_games_2024_25.csv'
     home_games.to_csv(output, index=False)
     print(f"Data saved to {output}")
 
